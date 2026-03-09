@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "ChusMail",
+    "description": "Gestión de cuentas de correo, filtros por remitente, códigos OTP y notificaciones.",
+    "url": "https://chusmail.up.railway.app",
+    "order": 1,
+    "previewImageUrl": "/previews/mmindbbfh28y00fy.png"
+  },
+  {
+    "id": "2",
+    "title": "SQUISH",
+    "description": "Compresor de imágenes en el navegador. Tus imágenes nunca salen de tu dispositivo.",
+    "url": "https://squish-production-056a.up.railway.app",
+    "order": 2,
+    "previewImageUrl": "/previews/mminmukemplbdt0a.png"
+  },
+  {
+    "id": "3",
+    "title": "Stock",
+    "description": "Sistema de gestión para depósito o negocio en general: stock, pedidos, facturas y reportes.",
+    "url": "https://stocktest-production.up.railway.app",
+    "order": 3,
+    "previewImageUrl": "https://http2.mlstatic.com/D_NQ_NP_999131-MLA82454225507_022025-F.jpg"
+  }
+]
